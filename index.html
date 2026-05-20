@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoVida - Campaña Ambiental</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f0fdf4;
+            color: #333;
+        }
+
+        header {
+            background:
+                linear-gradient(rgba(0, 0, 0, 0.5),
+                    rgba(0, 0, 0, 0.5)),
+                url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-size: 65px;
+        }
+
+        header p {
+            font-size: 24px;
+            margin-top: 15px;
+        }
+
+        nav {
+            background: #14532d;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #bbf7d0;
+        }
+
+        section {
+            padding: 70px 20px;
+        }
+
+        .contenedor {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            color: #14532d;
+            margin-bottom: 35px;
+            font-size: 40px;
+        }
+
+        .info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .box {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+
+        .box h3 {
+            color: #166534;
+            margin-bottom: 15px;
+        }
+
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .galeria img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: 0.3s;
+        }
+
+        .galeria img:hover {
+            transform: scale(1.03);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        table th,
+        table td {
+            border: 1px solid #ccc;
+            padding: 15px;
+            text-align: center;
+        }
+
+        table th {
+            background: #166534;
+            color: white;
+        }
+
+        iframe {
+            width: 100%;
+            height: 450px;
+            border-radius: 15px;
+            margin-top: 20px;
+        }
+
+        form {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        form label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        form input,
+        form textarea,
+        form select {
+            width: 100%;
+            padding: 12px;
+            margin-top: 5px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+        }
+
+        form button {
+            margin-top: 25px;
+            width: 100%;
+            padding: 15px;
+            background: #166534;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background: #14532d;
+        }
+
+        footer {
+            background: #052e16;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header id="inicio">
+        <h1>EcoVida</h1>
+        <p>Campaña Ambiental para proteger nuestro planeta</p>
+    </header>
+
+    <!-- MENU -->
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#problema">Problema</a></li>
+            <li><a href="#acciones">Acciones</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#video">Video</a></li>
+            <li><a href="#formulario">Participa</a></li>
+        </ul>
+    </nav>
+
+    <!-- INFORMACION -->
+    <section id="problema">
+        <div class="contenedor">
+
+            <h2>Sobre la Campaña</h2>
+
+            <div class="info">
+
+                <article class="box">
+                    <h3>Problema Ambiental</h3>
+                    <p>
+                        La contaminación, el desperdicio de agua y el exceso de residuos
+                        afectan gravemente el medio ambiente y la salud de las personas.
+                    </p>
+                </article>
+
+                <article class="box">
+                    <h3>Objetivo</h3>
+                    <p>
+                        Promover el reciclaje, el ahorro de agua y la educación ambiental
+                        en la comunidad.
+                    </p>
+                </article>
+
+                <article class="box">
+                    <h3>Beneficios</h3>
+                    <p>
+                        Crear espacios más limpios, reducir la contaminación y mejorar
+                        la calidad de vida.
+                    </p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- TABLA -->
+    <section id="acciones">
+        <div class="contenedor">
+
+            <h2>Acciones Ambientales</h2>
+
+            <table>
+
+                <tr>
+                    <th>Acción</th>
+                    <th>Descripción</th>
+                    <th>Beneficio</th>
+                    <th>Institución/persona responsable</th>
+                </tr>
+
+                <tr>
+                    <td>Reciclaje</td>
+                    <td>Separar residuos reciclables</td>
+                    <td>Reduce la contaminación</td>
+                    <td>Comunidad EcoVida</td>
+                </tr>
+
+                <tr>
+                    <td>Ahorro de agua</td>
+                    <td>Cerrar llaves y reutilizar agua</td>
+                    <td>Disminuye el desperdicio</td>
+                    <td>Ciudadanos</td>
+                </tr>
+
+                <tr>
+                    <td>Siembra de árboles</td>
+                    <td>Jornadas de reforestación</td>
+                    <td>Mejora el aire</td>
+                    <td>Alcaldía Municipal</td>
+                </tr>
+
+                <tr>
+                    <td>Limpieza comunitaria</td>
+                    <td>Recolección de basura</td>
+                    <td>Espacios limpios</td>
+                    <td>Voluntarios</td>
+                </tr>
+
+                <tr>
+                    <td>Energía renovable</td>
+                    <td>Uso de paneles solares</td>
+                    <td>Reduce emisiones</td>
+                    <td>Empresas ambientales</td>
+                </tr>
+
+            </table>
+        </div>
+    </section>
+
+    <!-- IMAGENES -->
+    <section id="galeria">
+        <div class="contenedor">
+
+            <h2>Galería Ambiental</h2>
+
+            <div class="galeria">
+
+                <img src="https://images.unsplash.com/photo-1492496913980-501348b61469"
+                    alt="Reciclaje ambiental">
+
+                <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8"
+                    alt="Naturaleza y árboles">
+
+                <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6"
+                    alt="Cuidado del medio ambiente">
+
+            </div>
+        </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section id="video">
+        <div class="contenedor">
+
+            <h2>Video sobre Reciclaje y Medio Ambiente</h2>
+
+            <iframe src="https://www.youtube.com/embed/gKB_7MUPxT4"
+                title="Video ambiental"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+    </section>
+
+    <!-- FORMULARIO -->
+    <section id="formulario">
+        <div class="contenedor">
+
+            <h2>Formulario de Participación</h2>
+
+            <form>
+
+                <label>Nombre:</label>
+                <input type="text"
+                    required
+                    minlength="3"
+                    maxlength="30"
+                    placeholder="Ingrese su nombre">
+
+                <label>Correo:</label>
+                <input type="email"
+                    required
+                    placeholder="Ingrese su correo">
+
+                <label>Barrio/Vereda:</label>
+                <input type="text"
+                    required
+                    minlength="3"
+                    maxlength="40"
+                    placeholder="Ingrese su barrio o vereda">
+
+                <label>Actividad en la que desea participar:</label>
+
+                <select required>
+                    <option value="">Seleccione una opción</option>
+                    <option>Reciclaje</option>
+                    <option>Siembra de árboles</option>
+                    <option>Limpieza comunitaria</option>
+                    <option>Educación ambiental</option>
+                </select>
+
+                <label>Disponibilidad:</label>
+                <input type="date" required>
+
+                <label>Mensaje:</label>
+                <textarea required
+                    minlength="10"
+                    maxlength="200"
+                    placeholder="Escriba un mensaje">
+                </textarea>
+
+                <button type="submit">Enviar Información</button>
+
+            </form>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 EcoVida | Campaña Ambiental HTML5</p>
+    </footer>
+
+</body>
+
+</html>
